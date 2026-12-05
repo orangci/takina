@@ -7,7 +7,8 @@ on:
 
 jobs:
   Deploy:
-    runs-on: ubuntu-latest
+    # the docker runner hands this job the docker socket, which buildx needs
+    runs-on: docker
     permissions:
       contents: read
       packages: write
